@@ -1,0 +1,6 @@
+{
+  "name": "TripCraft – Smart Budget & Route Itinerary Planner",
+  "description": "Smart budget and zone-grouped route itinerary planner for Bengaluru, Mysuru, Mangaluru, and Coorg with complete Java backend source code, setup instructions, and project documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

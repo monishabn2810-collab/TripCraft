@@ -1,0 +1,36 @@
+city,name,category,cost,rating,hours,zone
+Bengaluru,Cubbon Park,Nature,0,4.6,1.5,Central
+Bengaluru,Vidhana Soudha Exterior,Heritage,0,4.7,0.75,Central
+Bengaluru,Commercial Street,Shopping,300,4.4,1.5,Central
+Bengaluru,Church Street Book & Cafe Walk,Food,250,4.5,1.0,Central
+Bengaluru,Lalbagh Botanical Garden,Nature,30,4.7,2.0,South
+Bengaluru,Tipu Sultan's Summer Palace,Heritage,20,4.3,1.0,South
+Bengaluru,VV Puram Food Street,Food,220,4.6,1.5,South
+Bengaluru,Bangalore Palace,Heritage,240,4.4,1.5,North
+Bengaluru,CTR Shri Sagar Malleshwaram,Food,180,4.7,1.0,North
+Mysuru,Mysuru Palace,Heritage,100,4.8,2.0,Central
+Mysuru,Devaraja Market,Shopping,200,4.5,1.0,Central
+Mysuru,Hotel Mylari Dosa,Food,150,4.6,0.75,Central
+Bengaluru,Jayanagar 4th Block Market,Shopping,250,4.4,1.5,South
+Mysuru,Jaganmohan Palace Art Gallery,Heritage,75,4.4,1.25,Central
+Mysuru,Chamundi Hills & Temple,Nature,30,4.7,1.5,South
+Mysuru,Karanji Lake Nature Park,Nature,50,4.5,1.5,East
+Mysuru,St. Philomena's Cathedral,Heritage,0,4.6,1.0,North
+Mysuru,Brindavan Gardens,Nature,50,4.4,2.0,North
+Mangaluru,Panambur Beach,Nature,0,4.5,1.5,North
+Mangaluru,Tannirbhavi Beach,Nature,0,4.6,1.5,North
+Mangaluru,Kadri Manjunatha Temple,Heritage,0,4.7,1.0,Central
+Mangaluru,St. Aloysius Chapel,Heritage,0,4.7,1.0,Central
+Mangaluru,Pabbas Ideal Ice Cream Cafe,Food,220,4.8,1.0,Central
+Mangaluru,Hampankatta Central Market,Shopping,150,4.3,1.0,Central
+Mangaluru,Sultan Battery Watchtower,Heritage,20,4.3,1.0,West
+Mangaluru,Pilikula Nisargadhama,Nature,100,4.5,2.0,East
+Coorg,Raja's Seat Viewpoint,Nature,20,4.6,1.0,Madikeri Central
+Coorg,Madikeri Fort,Heritage,0,4.4,1.0,Madikeri Central
+Coorg,Omkareshwara Temple,Heritage,0,4.6,0.75,Madikeri Central
+Coorg,Coorg Cuisine Kodava Kitchen,Food,450,4.6,1.25,Madikeri Central
+Coorg,Abbey Falls,Nature,50,4.5,1.5,Madikeri North
+Coorg,Mandalpatti Viewpoint Jeep Trail,Nature,600,4.7,2.0,Madikeri North
+Coorg,Namdroling Monastery Golden Temple,Heritage,0,4.8,1.5,Kushalnagar East
+Coorg,Dubare Elephant Camp,Nature,800,4.5,2.5,Kushalnagar East
+Coorg,Kushalnagar Spice & Coffee Market,Shopping,400,4.4,1.0,Kushalnagar East
